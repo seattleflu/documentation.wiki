@@ -48,7 +48,7 @@ This number will change if you specify a different number of copies per barcode 
 Identifier set (type)                             | SKU of labels     | Barcodes/box | Barcodes/sheet | Notes
 ------------------------------------------------- | ----------------- | -----------: | -------------: | -----
 `samples`                                         | [LCRY-2380][]     |        1,020 |             51 | in duplicate, with the last column blank. `default` layout.
-`samples`                                         | [LCRY-2380][]     |        2,380 |             119 | `singlet` layout
+`samples`                                         | [LCRY-2380][]     |        2,380 |            119 | `singlet` layout
 `collections-seattleflu.org`                      | [LCRY-1100-Y][]   |        1,040 |             52 | These are used for retrospective SCH samples
 `collections-kiosks`                              | [LCRY-1100-Y][]   |          520 |             26 | in duplicate, one-off mint of singlets for shelters
 `collections-kiosks-asymptomatic`                 | [LCRY-1100][]     |        1,040 |             52 |
@@ -78,7 +78,7 @@ Identifier set (type)                             | SKU of labels     | Barcodes
 `collections-uw-tiny-swabs-observed`              | [LCRY-2380][]     |        2,380 |            119 | singles, UW Tiny Swabs in-person (observed)
 `collections-childcare`                           | [LCRY-1100][]   |          1,040 |             52 | **INACTIVE**, singles, Childcare Study
 `collections-school-testing-home`                 | [LCRY-1100][]   |            520 |             26 | **INACTIVE**, duplicates, Snohomish Schools at home
-`collections-school-testing-observed`             | [LCRY-1100][]   |           1040 |             52 | **INACTIVE**, singles, Snohomish Schools observed/in-person
+`collections-school-testing-observed`             | [LCRY-1100][]   |          1,040 |             52 | **INACTIVE**, singles, Snohomish Schools observed/in-person
 `collections-apple-respiratory`                   | [LCRY-1100][]   |            520 |             26 | duplicates, Apple Study
 `collections-apple-respiratory-serial`            | [LCRY-1100][]   |            520 |             26 | duplicates, the "serial" barcodes for Apple Study
 `collections-adult-family-home-outbreak`          | [LCRY-1100][]   |          1,040 |             52 | singlets, Adult Family Home (AFH) Outbreaks (not for Workplace Outbreaks)
@@ -87,8 +87,8 @@ Identifier set (type)                             | SKU of labels     | Barcodes
 `collections-workplace-outbreak-tiny-swabs`       | [LCRY-2380][]   |          2,380 |            119 | singlets, TINY Workplace Outbreaks (not for Adult Family Home AFH Outbreaks)
 `collections-radxup-yakima-schools-home`          | [LCRY-1100][]   |            520 |             26 | **INACTIVE**, duplicates, Yakima Schools (Radxup) at home
 `collections-radxup-yakima-schools-observed`      | [LCRY-1100][]   |          1,040 |             52 | **INACTIVE**, singlets, Yakima Schools (Radxup) observed/in-person
-`collections-airs`                                | [LCRY-1100-W][]  |            520 |             26 | duplicates, FH Prospective Sero Study AIM 3B (AIRS)
-`collections-cascadia-tiny-swabs-home`            | [LCRY-2380][]  |            1,020 |             51 | duplicates, tiny swabs, final column blank
+`collections-airs`                                | [LCRY-1100-W][]  |           520 |             26 | duplicates, FH Prospective Sero Study AIM 3B (AIRS)
+`collections-cascadia-tiny-swabs-home`            | [LCRY-2380][]  |           1,020 |             51 | duplicates, tiny swabs, final column blank
 
 
 [LCRY-2380]: https://www.divbio.com/product/lcry-2380
