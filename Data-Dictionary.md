@@ -97,7 +97,7 @@ Rows in the `presence_absence` table represent: A presence/absence test result f
 - `sample_id`: Internal id of the [sample](#sample) that is being tested for presence/absence of a target; integer
 - `target_id`: Internal id of the [target](#target) for the presence/absence test; integer
 - `present`: The result of a presence/absence test. True if the target is found, False if not, null if inconclusive; boolean
-- `details`: The details for each replicate of a presence/absence test; integer
+- `details`: The details for each replicate of a presence/absence test; jsonb
 - `created`: When this presence/absence test was first processed by ID3C; timestamp
 - `modified`: When this presence/absence test was last modified; timestamp
 
